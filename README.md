@@ -1,4 +1,4 @@
-# github-core-clone-01 — In-Memory HTTP/2 & Git Smart-HTTP Forge
+# git-smart-http-mem — In-Memory HTTP/2 & Git Smart-HTTP Forge
 
 Zero-dependency in-memory Git forge built on Node.js standard libraries (`node:http2`, `node:http`, `node:net`, `node:crypto`, `node:zlib`).
 
